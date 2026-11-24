@@ -1,0 +1,42 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.ssh/
+
+# VPN configurations
+*.ovpn
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Local Docker data
+docker-data/
+volumes/
+
+# Private materials
+private/
+raw-screenshots/
+flags.txt
