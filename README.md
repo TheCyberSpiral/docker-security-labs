@@ -12,6 +12,8 @@ Practical notes from learning Docker on Kali Linux, with a focus on container li
 | [Docker networking](03-docker-networking/README.md) | Bridge networks, network inspection, container connectivity, and Docker DNS |
 | [Metasploitable 2 lab](02-vulnerable-applications/metasploitable2/README.md) | Lab architecture, setup, and testing workflow |
 | [VSFTPD 2.3.4 write-up](02-vulnerable-applications/metasploitable2/vsftpd-2.3.4.md) | Service discovery, Metasploit configuration issue, and confirmed lab result |
+| [DVWA lab](02-vulnerable-applications/dvwa/README.md) | DVWA setup, port mapping, docker cp, Debian Stretch troubleshooting, and container lifecycle |
+| [Kali GUI and VNC](06-kali-gui-vnc/README.md) | XFCE desktop in Docker, TightVNC server, TigerVNC client, and remote desktop connectivity |
 
 ## Lab environment
 
@@ -20,6 +22,8 @@ Practical notes from learning Docker on Kali Linux, with a focus on container li
 - Container images: `kalilinux/kali-rolling`, `ubuntu`, `hello-world`, and `tleemcjr/metasploitable2:latest`
 - Tools: Docker CLI, Nmap, Metasploit Framework
 - Notes: Obsidian / Markdown
+- Container images: `kalilinux/kali-rolling`, `ubuntu`, `hello-world`, `tleemcjr/metasploitable2:latest`, and `vulnerables/web-dvwa`
+- Tools: Docker CLI, Nmap, Metasploit Framework, XFCE, TightVNC, TigerVNC Viewer
 
 ## Learning approach
 
@@ -36,6 +40,8 @@ All security testing described here was carried out against a deliberately vulne
 - [x] Image and container basics
 - [x] User-defined Docker bridge networking
 - [x] Local Metasploitable 2 / VSFTPD exploitation exercise
+- [x] DVWA setup, Docker file transfers, and container lifecycle
+- [x] Kali Linux GUI in Docker using XFCE and VNC
 - [ ] More labs and defensive analysis
 
 ## Next steps
