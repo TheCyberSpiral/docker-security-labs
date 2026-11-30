@@ -65,6 +65,3 @@ These package commands assume the interactive shell inside the Kali container is
 - A successful exploitation session inside a container does **not** automatically mean root access to the Docker host.
 - An exploit module's selected target and payload change its required settings.
 
-## Evidence
-
-Add **sanitized screenshots** to `screenshots/` only after checking for sensitive information. The textual findings are already documented in the linked write-up.
