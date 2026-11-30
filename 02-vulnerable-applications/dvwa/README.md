@@ -149,9 +149,4 @@ docker ps
 - Old software images can reveal package-management and trust-chain problems.
 - Deliberately vulnerable applications must be exposed only in a controlled lab.
 
-## Evidence to add
-
-- [ ] Screenshot of DVWA setup/login (sanitized)
-- [ ] Output showing `docker ps` and the loopback-bound port
-- [ ] Redacted APT errors and `docker cp` result
 
