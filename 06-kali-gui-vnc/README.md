@@ -127,9 +127,4 @@ docker ps
 - Replacing an unavailable client does not require changing the server protocol.
 - GUI applications inside containers are not automatically full virtual machines.
 
-## Evidence to add
-
-- [ ] Screenshot of the VNC desktop (avoid displaying private information)
-- [ ] `docker ps` showing `kali-gui`
-- [ ] A short log excerpt confirming the TightVNC display
 
