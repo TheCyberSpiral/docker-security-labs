@@ -75,8 +75,3 @@ On a user-defined bridge network, Docker provides embedded DNS resolution for co
 
 User-defined networks help organize and separate workloads, but network attachment is not the same as a complete security boundary. Review published ports, outbound connectivity, and container privileges when setting up vulnerable labs.
 
-## To expand in future
-
-- [ ] Record an anonymized `docker network inspect` output
-- [ ] Add evidence of name resolution and connectivity tests
-- [ ] Compare behavior before and after disconnection
