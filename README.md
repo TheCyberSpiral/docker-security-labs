@@ -16,6 +16,7 @@ Practical notes from learning Docker on Kali Linux, with a focus on container li
 | [Kali GUI and VNC](06-kali-gui-vnc/README.md) | XFCE desktop in Docker, TightVNC server, and TigerVNC client |
 | [Custom Docker Images](07-custom-docker-images/README.md) | Building Kali, Ubuntu, and Debian images using Dockerfiles; RUN, CMD, and ENTRYPOINT |
 | [Docker Volumes & Persistent Storage](08-docker-volumes/README.md) | Named volumes, bind mounts, Nmap scan results, and troubleshooting incorrect mount paths |
+| [Docker Compose & Multi-Container Applications](09-docker-compose/README.md) | WordPress, MySQL, Docker networking, volumes, and troubleshooting database initialization |
 
 ## Lab Environment
 
@@ -58,7 +59,7 @@ No unauthorized testing of third-party systems is performed.
 - [x] Named volumes and persistent storage
 - [x] Bind mounts and mount-path troubleshooting
 - [x] Saving Nmap scan results outside temporary containers
-- [ ] Docker Compose and multi-container applications
+- [x] Docker Compose and multi-container applications
 - [ ] Further container-security and hardening experiments
 
 ## Next Steps
