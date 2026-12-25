@@ -40,3 +40,4 @@ volumes/
 private/
 raw-screenshots/
 flags.txt
+/02-vulnerable-applications/metasploitable2/screenshots/
