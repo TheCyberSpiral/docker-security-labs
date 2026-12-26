@@ -128,7 +128,7 @@ docker stats
 - If the system is continually swapping pages in and out, performance may suffer severely (*thrashing*).
 - Increasing swap can provide more headroom before out-of-memory conditions, but **does not make the VM faster** and does not increase physical RAM.
 - First identify memory-heavy processes/containers and whether they all need to run simultaneously.
-- Increase VM RAM only if the physical Windows host has enough to spare; my laptop has **8 GB physical RAM**, so this is a real constraint.
+- Increase VM RAM only if the host machine has sufficient available memory.
 
 ## 4. Docker: `--memory` versus `--memory-swap`
 
